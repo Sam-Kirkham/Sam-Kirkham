@@ -1,7 +1,7 @@
 ## Hi there 👋
 My name is Sam! I'm currently a Masters of Statistics Student at Brigham Young University (BYU). I am enjoying the program and learning lots about probability, Statistical models (including GLMs), and statistical computation. I am doing some research on injuries in college and professional basketball based on distance travelled between games, distance travelled during games and time off between games. Ask me about it!
 
-A project repository on here that I am very proud of is the Rodents-Case-Study-Competition. Me and my team joined a case study competition where we were looking for possible actions that would help better manage NYC's rat problem. All we were given was some messy data and the research question. We created an areal model that when plotted showed the areas in the city that needed the most attention. We were able to model the 311 rodent report rates using that areal model, but I also made a random forest to model that data as well.
+A project repository on here that I am very proud of is the Rodents-Case-Study-Competition. Me and my team joined a case study competition where we were looking for possible actions that would help better manage NYC's rat problem. All we were given was some messy data and the research question. We created an areal model that when plotted showed the areas in the city that needed the most attention. We were able to model the 311 rodent report rates using that areal model, but I also made a random forest to model that data as well. Our results ended up winning the competition!
 
 Contact me at 21skirkham@gmail.com
 <!--
